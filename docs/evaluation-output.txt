@@ -1,0 +1,4 @@
+Assumed at-home probability: assigned time 0.65, chosen slot 0.9; 200 runs each
+orders | A arrival-order km | B slot+route km | C slot+groups+route km | C trips | missed A -> C
+    20 |              145.9 |           112.4 |                  165.5 |    15.1 | 36% -> 10%
+    40 |              287.5 |           157.1 |                  279.5 |    24.3 | 34% -> 10%
